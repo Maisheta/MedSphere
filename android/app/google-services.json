@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "698493143809",
+    "project_id": "medsphere-e107e",
+    "storage_bucket": "medsphere-e107e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698493143809:android:77d814d668ac28f070a900",
+        "android_client_info": {
+          "package_name": "com.example.medsphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCq74dglzndmQBMdOIzjnF3A5miZ8iFCYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
