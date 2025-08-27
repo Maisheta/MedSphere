@@ -7,7 +7,7 @@ Designed to make healthcare more accessible, organized, and efficient for everyo
 
 ## 📱 Screenshots
 
-![](../Copy of Untitled Design (2).png)
+<img width="1920" height="1080" alt="Copy of Untitled Design (2)" src="https://github.com/user-attachments/assets/35c16261-0289-4341-937b-d8212daeec23" />
 
 
 ---
